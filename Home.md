@@ -1,1 +1,2 @@
-Welcome to the ggg wiki!
+
+# Welcome to the ggg wiki!
